@@ -1,2 +1,2 @@
 # emergent-lab
-A growing laboratory of agent-based simulations, experiments, and research notes.
+Личная лаборатория агентных симуляций, вычислительных экспериментов и исследований эмерджентных систем.
