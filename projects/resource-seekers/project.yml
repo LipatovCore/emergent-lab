@@ -1,0 +1,16 @@
+id: 1
+title: Resource Seekers
+title_ru: Искатели ресурсов
+
+status: modeling
+learning_stage: 0
+difficulty: beginner
+
+technology:
+  - NetLogo
+
+topics:
+  - agent-based-modeling
+  - random-walk
+  - resource-search
+  - emergence
